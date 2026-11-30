@@ -148,7 +148,7 @@
         .tabla-a.mb-0(data-aos="flip-left")
           
           table
-            caption.mb-3 Nota: elaboración didáctica a partir de Shopify (2024).
+            caption.mb-3 Nota. Elaboración didáctica a partir de Shopify (2024).
             thead
               tr
                 th.col-auto.col-lg-3 Etapa
@@ -200,7 +200,7 @@
     .row.justify-content-center.align-items-stretch.mb-4
       .col-12.col-lg-4.mb-5.mb-lg-0
         .tarjeta.color-primario-10.p-3.px-5.mb-0.h-100.w-100
-          p.mb-0 Para profundizar en la presentación comercial de los productos, se invita a consultar el pódcast #[strong Del producto al mercado: preparar un lanzamiento], que aborda la coordinación entre comunicación, disponibilidad y atención al cliente, y explica cómo utilizar los resultados para orientar mejoras.
+          p.mb-0 Para profundizar en la presentación comercial de los productos, se invita a consultar el pódcast "Del producto al mercado: preparar un lanzamiento”, que aborda la coordinación entre comunicación, disponibilidad y atención al cliente, y explica cómo utilizar los resultados para orientar mejoras.
       .col-12.col-lg-8.mb-0
         .tarjeta.tarjeta--fondo-img-01.py-3.px-5.h-100.w-100(data-aos="zoom-in-right")
           .row.align-items-center
@@ -209,8 +209,8 @@
               h3.mb-3 
               p.mb-5 
               TarjetaAudio.color-acento-contenido.p-3.mb-0(
-                texto="<span style='font-style: normal !important;'>Del producto al mercado: preparar un lanzamiento"
-                :audio="require_src('@/assets/curso/podcast/135329_CF08_podcas_01.mp3')"
+                texto="<span style='font-style: normal !important;'>“Del producto al mercado: preparar un lanzamiento”"
+                :audio="require_src('@/assets/curso/podcast/135329_CF08_podcas_02.mp3')"
                 tiempo
               )
 

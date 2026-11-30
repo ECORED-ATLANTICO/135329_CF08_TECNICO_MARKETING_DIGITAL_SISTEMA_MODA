@@ -192,7 +192,7 @@
         p.mb-0 Cuando los productos están definidos y validados, se prepara la información necesaria para presentarlos y comercializarlos. Esta etapa relaciona producción, inventario, comunicación y atención al cliente.
 
     .tarjeta.color-secundario-5.p-3.px-5.mb-5
-      p.mb-0.text-center La siguiente tabla ilustra la preparación necesaria que requiere el producto para su comercialización.
+      p.mb-0.text-center La siguiente tabla detalla la preparación necesaria que requiere el producto para su comercialización.
     
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-10.mb-0

@@ -176,7 +176,7 @@
     .row.justify-content-center.align-items-stretch.mb-4
       .col-12.col-lg-4.mb-5.mb-lg-0
         .tarjeta.color-primario-10.p-3.px-5.mb-0.h-100.w-100
-          p.mb-0 Para complementar los conocimientos sobre la mezcla de productos, se invita a consultar el pódcast Del producto al portafolio: una oferta coherente, que explica la relación entre líneas, modelos y variantes, y aborda las decisiones que permiten organizar y actualizar la oferta de una empresa de moda.
+          p.mb-0 Para complementar los conocimientos sobre la mezcla de productos, se invita a consultar el pódcast "Del producto al portafolio: una oferta coherente", que explica la relación entre líneas, modelos y variantes, y aborda las decisiones que permiten organizar y actualizar la oferta de una empresa de moda.
       .col-12.col-lg-8.mb-0
         .tarjeta.tarjeta--fondo-img-01.py-3.px-5.h-100.w-100(data-aos="zoom-in-right")
           .row.align-items-center
@@ -185,7 +185,7 @@
               h3.mb-3 
               p.mb-5 
               TarjetaAudio.color-acento-contenido.p-3.mb-0(
-                texto="<span style='font-style: normal !important;'>Del producto al portafolio: una oferta coherente"
+                texto="<span style='font-style: normal !important;'>\"Del producto al portafolio: una oferta coherente\""
                 :audio="require_src('@/assets/curso/podcast/135329_CF08_podcas_01.mp3')"
                 tiempo
               )
